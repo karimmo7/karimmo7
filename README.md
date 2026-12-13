@@ -37,7 +37,7 @@
 
 ## About Me
 
-I'm **Karim Mohamed Abdelhady**, an AI Automation Builder and Communication & Electronics Engineering student focused on turning repetitive manual operations into clean, connected workflows.
+I'm **Karim Mohamed Abdelhady**, an AI Automation Engineer and Communication & Electronics Engineering student focused on turning repetitive manual operations into clean, connected workflows.
 
 - 🔭 **Currently building:** Practical **n8n workflows & AI Agents** for HR CV screening, intelligent email triage, automated RSS opportunity hunting, and RAG-based company knowledge assistants.
 - 💼 **Open for Freelance:** Helping teams, founders, and agencies automate everyday work across **Gmail, Google Workspace, Telegram, APIs, Webhooks, and Supabase**.
