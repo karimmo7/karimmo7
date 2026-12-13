@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:115E59,100:3ECF8E&height=210§ion=header&text=Karim%20Mohamed&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Automation%20Builder%20%7C%20n8n%20%2B%20AI%20Agents&descAlignY=63&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:115E59,100:3ECF8E&height=210§ion=header&text=Karim%20Mohamed&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Automation%20Engineer%20%7C%20n8n%20%2B%20AI%20Agents&descAlignY=63&descSize=18" width="100%" />
 
 <h3>Make everyday work flow intelligently.</h3>
 
@@ -37,7 +37,7 @@
 
 ## About Me
 
-I'm **Karim Mohamed Abdelhady**, an AI Automation Engineer and Communication & Electronics Engineering student focused on turning repetitive manual operations into clean, connected workflows.
+I'm **Karim Mohamed Abdelhady**, an **AI Automation Engineer** and Communication & Electronics Engineering student focused on turning repetitive manual operations into clean, connected workflows.
 
 - 🔭 **Currently building:** Practical **n8n workflows & AI Agents** for HR CV screening, intelligent email triage, automated RSS opportunity hunting, and RAG-based company knowledge assistants.
 - 💼 **Open for Freelance:** Helping teams, founders, and agencies automate everyday work across **Gmail, Google Workspace, Telegram, APIs, Webhooks, and Supabase**.
@@ -67,7 +67,7 @@ Every automation I build follows a structured 4-stage engineering pipeline—not
 
 ## Featured Automation Systems
 
-*Click any project card below to inspect the problem, workflow architecture, and stack.*
+*Click any project card below to inspect the problem, workflow architecture, business impact, and stack.*
 
 <details open>
 <summary><strong>01 · AI CV Screening & Recruitment Pipeline</strong> — <code>HR</code> <code>Flagship</code></summary>
@@ -75,6 +75,7 @@ Every automation I build follows a structured 4-stage engineering pipeline—not
 
 - **Problem:** HR teams spend hours manually reading unstructured resumes and sorting applicants across different job roles.
 - **Workflow Architecture:** Ingests uploaded resumes from **Google Drive** → parses PDF layouts accurately via **LlamaParse** → routes candidates through role-specific **OpenAI** evaluation prompts → writes structured scores and summaries directly into **Google Sheets**.
+- **Impact:** Replaces manual first-pass CV sorting with a consistent, structured candidate tracker ready for quick shortlisting.
 - **Stack:** `n8n` `OpenAI` `LlamaParse` `Google Drive` `Google Sheets` `JSON`
 
 <p>
@@ -89,6 +90,7 @@ Every automation I build follows a structured 4-stage engineering pipeline—not
 
 - **Problem:** Hiring managers need quick answers about screened candidates without manually filtering large spreadsheets.
 - **Workflow Architecture:** Connects **Telegram** routing to an **OpenAI-powered AI Agent** equipped with a **Google Sheets** lookup tool, turning raw screening rows into concise, readable HR briefs on demand.
+- **Impact:** Gives recruiters instant conversational access to candidate data from their phone without opening a single spreadsheet.
 - **Stack:** `n8n` `OpenAI` `AI Agent` `Telegram Bot` `Google Sheets`
 
 <p>
@@ -103,6 +105,7 @@ Every automation I build follows a structured 4-stage engineering pipeline—not
 
 - **Problem:** Urgent VIP client messages get buried inside busy inboxes alongside routine notifications and low-priority threads.
 - **Workflow Architecture:** Uses **Google Gemini** to classify incoming emails across **5 Gmail label branches**, applies automated labels, sends instant **Telegram** alerts for urgent threads, and generates contextual Gmail reply drafts on the VIP-client path.
+- **Impact:** Keeps inboxes organized automatically and prepares ready-to-review VIP replies so critical leads never wait.
 - **Stack:** `n8n` `Google Gemini` `Gmail` `JavaScript` `Telegram`
 
 <p>
@@ -117,6 +120,7 @@ Every automation I build follows a structured 4-stage engineering pipeline—not
 
 - **Problem:** Manually checking job boards and freelance feeds daily wastes time and causes missed early opportunities.
 - **Workflow Architecture:** Runs scheduled **RSS** feed monitoring → filters and scores posts against target criteria using **Google Gemini** → formats structured summaries via **JavaScript** → delivers clean opportunity briefs straight to **Telegram**.
+- **Impact:** Filters out irrelevant noise and surfaces high-fit opportunities in real time as soon as they go live.
 - **Stack:** `n8n` `Google Gemini` `RSS` `JavaScript` `Telegram`
 
 <p>
@@ -131,11 +135,26 @@ Every automation I build follows a structured 4-stage engineering pipeline—not
 
 - **Problem:** Company SOPs, guides, and internal policies sit across Drive folders where team members struggle to retrieve quick answers.
 - **Workflow Architecture:** Dual pipeline: automated **Google Drive** document ingestion into a **Supabase** vector knowledge base + a conversational **Telegram AI Agent** with memory that answers team questions grounded in real company documents.
+- **Impact:** Turns static company files into a searchable 24/7 internal assistant that reduces repetitive team questions.
 - **Stack:** `n8n` `OpenAI` `RAG` `Supabase` `Google Drive` `Telegram`
 
 <p>
   <a href="https://karim-portfolio.karimmo497.workers.dev" target="_blank"><img src="https://img.shields.io/badge/View%20Case%20Study-0F172A?style=flat-square&logo=cloudflare&logoColor=3ECF8E" alt="View Case Study" /></a> 
   <a href="https://wa.me/201028955444?text=Hi%20Karim%2C%20I%27m%20interested%20in%20a%20RAG%20Knowledge%20Assistant." target="_blank"><img src="https://img.shields.io/badge/Request%20Similar%20System-3ECF8E?style=flat-square&logo=whatsapp&logoColor=0F172A" alt="Request Similar System" /></a>
+</p>
+</details>
+
+<details>
+<summary><strong>06 · DEPI Graduation Project — AI Agents & Automated Workflows Suite</strong> — <code>Open Source Repo</code></summary>
+<br/>
+
+- **Overview:** End-to-end collection of intelligent AI Agents and automated business workflows built with **n8n** and **LLMs** for the **Digital Egypt Pioneers Initiative (DEPI · AI & Automation Track)**.
+- **Focus:** Practical multi-step orchestration, API integration, structured AI outputs, and real-world workflow reliability.
+- **Stack:** `n8n` `AI Agents` `LLMs` `APIs` `JSON`
+
+<p>
+  <a href="https://github.com/karimmo7/n8n-Final-Project" target="_blank"><img src="https://img.shields.io/badge/View%20GitHub%20Repo-121011?style=flat-square&logo=github&logoColor=white" alt="View GitHub Repo" /></a> 
+  <a href="https://wa.me/201028955444?text=Hi%20Karim%2C%20I%20saw%20your%20n8n-Final-Project%20on%20GitHub%20and%20want%20to%20discuss%20an%20automation." target="_blank"><img src="https://img.shields.io/badge/Discuss%20a%20Project-3ECF8E?style=flat-square&logo=whatsapp&logoColor=0F172A" alt="Discuss a Project" /></a>
 </p>
 </details>
 
